@@ -1,0 +1,26 @@
+# ============================================================
+#  EasyWorship Scripture Automation — requirements.txt
+# ============================================================
+
+# Real-time audio capture (cross-platform)
+sounddevice>=0.4.6
+
+# Local offline speech-to-text (CPU & GPU)
+faster-whisper>=1.0.0
+
+# GUI automation
+pyautogui>=0.9.54
+Pillow>=10.0.0
+
+# Windows window management (Windows only — safe to install on all platforms)
+pygetwindow>=0.0.9
+
+# NumPy (audio buffer maths — usually already present)
+numpy>=1.24.0
+
+# Audio resampling (44.1 kHz → 16 kHz for Whisper)
+scipy>=1.10.0
+
+# Optional: PyTorch for CUDA GPU acceleration
+# Uncomment if you have an NVIDIA GPU and want CUDA inference:
+# torch>=2.0.0
